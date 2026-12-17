@@ -514,7 +514,7 @@ function triadName(q){
 const keyOf = q => q.idx + '|' + q.acc + '|' + q.type;
 
 const ROOTS_PLAIN = LETTERS.map((_, i) => [i, 0]);
-const ROOTS_ACC = [[0,1],[1,-1],[1,1],[2,-1],[3,1],[4,-1],[4,1],[5,-1],[5,1],[6,-1]];
+const ROOTS_ACC = [[0,1],[0,-1],[1,-1],[1,1],[2,-1],[2,1],[3,1],[3,-1],[4,-1],[4,1],[5,-1],[5,1],[6,-1],[6,1]];
 function buildPool(){
   const roots = settings.roots === 'alle' ? ROOTS_PLAIN.concat(ROOTS_ACC) : ROOTS_PLAIN;
   const pool = [];
